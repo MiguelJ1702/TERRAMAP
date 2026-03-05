@@ -391,11 +391,10 @@ Si usas TERRAMAP en una publicación científica, por favor cítalo:
   author    = {López Jiménez, Miguel Ángel and
                Álvarez Navarro, Juan Carlos and
                Ghisays Ruiz, Alfredo},
-  title     = {{TERRAMAP}: Software de adquisición geoeléctrica multielectródica
-               para tomografía de resistividad eléctrica 2D},
+  title     = {{TERRAMAP}: Automated Mapping of Subsurface Electrical Resistivity},
   year      = {2026},
   institution = {Universidad del Atlántico},
-  url       = {https://github.com/<usuario>/TERRAMAP}
+  url       = {https://github.com/MiguelJ1702/TERRAMAP}
 }
 ```
 
