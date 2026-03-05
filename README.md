@@ -8,7 +8,7 @@
 ![License](https://img.shields.io/badge/License-Academic-orange)
 ![Status](https://img.shields.io/badge/Status-Active%20Development-yellowgreen)
 
-TERRAMAP automatiza el ciclo completo de una campaña de **geofísica eléctrica**: conmutación de electrodos, medición diferencial de V e I, cálculo de resistividad aparente, validación del tendido y exportación directa hacia **Res2DInv** o inversión in-situ con **pyGIMLi**. Todo desde una sola interfaz de escritorio sin software externo de pago.
+TERRAMAP automatiza el ciclo completo de una campaña de **prospección geoeléctrica**: conmutación de electrodos, medición diferencial de V e I, cálculo de resistividad aparente, validación del tendido y exportación directa hacia **Res2DInv** o inversión in-situ con **pyGIMLi**. Todo desde una sola interfaz de escritorio sin software externo de pago.
 
 **Palabras clave:** `ERT` `electrical resistivity tomography` `resistivity meter` `geophysics` `geoelectrics` `Wenner` `Schlumberger` `dipole-dipole` `multielectrode` `Arduino` `PySide6` `pyGIMLi` `Res2DInv`
 
