@@ -1,0 +1,3 @@
+# Para hacer la conversión del archivo .ui a .py se ejecuta en la consola:
+pyside6-uic TG_GUI.ui -o tg_gui_ui.py
+

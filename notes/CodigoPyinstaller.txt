@@ -1,0 +1,7 @@
+Ejecutar en PowerShell
+
+Para abrir la carpeta:
+cd "G:\Mi unidad\UA\Física\Semillero\PySide6\InterfazTG\V8.0"
+
+Luego:
+pyinstaller --onedir --windowed --clean --name TERRAMAP --icon assets/terramap.ico --add-data "assets;assets" --collect-all pygimli --collect-all matplotlib --collect-all scipy --collect-all numpy --collect-all pyqtgraph --hidden-import pygimli.physics.ert --hidden-import matplotlib.backends.backend_qt5agg --hidden-import PySide6.QtSerialPort --hidden-import sqlite3 --runtime-hook core/runtime_hook.py main.py
