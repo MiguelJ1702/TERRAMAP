@@ -1,6 +1,6 @@
 # TERRAMAP
 
-> **Software de adquisición geoeléctrica multielectródica para tomografía de resistividad eléctrica 2D**
+> **Automated Mapping of Subsurface Electrical Resistivity**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![PySide6](https://img.shields.io/badge/GUI-PySide6%206.8-brightgreen?logo=qt)
